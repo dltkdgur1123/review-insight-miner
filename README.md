@@ -4,7 +4,7 @@
 
 🗓 개발기간 : 2026년 8월  
 💬 Demo URL : 임시 미리보기 URL 사용 중  
-📦 GitHub Repository : 등록 예정
+📦 [GitHub Repository](https://github.com/dltkdgur1123/review-insight-miner)
 
 > Review Insight Miner는 실제 고객 상담 데이터 없이도 샘플 데이터와 직접 붙여넣기 입력으로 데모할 수 있는 고객 피드백 분석 MVP입니다. 현재 버전은 로그인, 결제, 자동 크롤링, 외부 연동 없이 브라우저에서 규칙 기반 분석 결과를 보여주는 1차 MVP입니다.
 
